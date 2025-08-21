@@ -1,0 +1,143 @@
+{
+  "data": {
+    "knowledge_base_id": "KB-EDU-UGRAD",
+    "target_demographic": "在校及刚毕业大学生 (University Students & Recent Graduates)",
+    "demographic_vulnerabilities": [
+      "社会经验不足，对职场、金融流程缺乏认知",
+      "经济压力大，有强烈的兼职、赚钱需求",
+      "求职心切，渴望获得实习或工作机会，容易被“名企”光环迷惑",
+      "对“个人信用”、“在线账户”等概念一知半解，易被权威话术影响",
+      "习惯于线上沟通和操作，对非官方链接、App的警惕性不足"
+    ],
+    "scam_profiles": [
+      {
+        "kb_entry_id": "KB-UGRAD-001",
+        "scam_name": "“线上任务/点赞助力”返利骗局 (Online Task / Engagement Reward Scam)",
+        "scam_type_tags": [
+          "兼职骗局 (Part-time Job Scam)",
+          "预付费用骗局 (Advance-Fee Fraud)",
+          "沉没成本陷阱 (Sunk Cost Trap)"
+        ],
+        "scammer_persona": "“平台任务派单员”、“品牌推广部经理”、“App地推团队”",
+        "deception_narrative_flow": {
+          "stage_1_lure": "通过社交媒体、校园群组发布“轻松、高回报、即时结算”的兼职广告，如“每单10-50元，手机操作即可”，吸引学生关注。",
+          "stage_2_hook": "引导学生加入特定的小群或下载非主流聊天App。派发一个“体验任务”（如点赞、关注），并【立即返还】小额本金和佣金（如支付50元，返还55元），以此建立信任。",
+          "stage_3_trap": "声称“体验期”结束，要获得更高佣金必须完成“进阶任务”或“组合任务”。这类任务要求学生预先垫付数百甚至数千元的产品资金。",
+          "stage_4_escalation": "在学生完成一笔大额垫付后，骗子以“系统延迟”、“任务超时”、“网络波动”等借口，告知其资金和佣金已被临时冻结。",
+          "stage_5_sunk_cost": "为“解冻”资金，骗子会要求学生完成一个金额更大的“修复任务”或“认证任务”，利用学生急于拿回本金的心理，诱使其投入更多钱款。"
+        },
+        "key_tactics_used": [
+          "初期小利引诱 (Initial Small Reward)",
+          "沉没成本心理 (Sunk Cost Fallacy)",
+          "营造虚假紧迫感 (False Urgency)",
+          "群体氛围烘托 (Using fake group members to show off earnings)"
+        ],
+        "red_flags_and_prevention": {
+          "red_flags": [
+            "任何要求预先垫付资金的“工作”。",
+            "承诺的报酬远高于正常市场水平。",
+            "通过非官方应用进行沟通和派单。",
+            "群聊中不断有人晒出“高额回报”截图。"
+          ],
+          "prevention": "请牢记：任何形式的线上刷单任务都是骗局。不要相信任何需要自己先掏钱的兼职。正规企业招聘会通过官方渠道，签订正式合同。"
+        }
+      },
+      {
+        "kb_entry_id": "KB-UGRAD-002",
+        "scam_name": "虚假招聘/“付费内推”骗局 (Fake Recruitment / Paid Internal Referral Scam)",
+        "scam_type_tags": [
+          "求职骗局 (Job-seeking Scam)",
+          "预付费用骗局 (Advance-Fee Fraud)",
+          "身份冒充 (Impersonation)"
+        ],
+        "scammer_persona": "“名企HR顾问”、“内部推荐人”、“职业规划导师”",
+        "deception_narrative_flow": {
+          "stage_1_lure": "在招聘网站或学生社群发布知名企业的虚假招聘信息，岗位诱人，要求模糊，并留下个人联系方式。",
+          "stage_2_hook": "与求职学生联系后，赞赏其履历，但暗示竞争激烈。随即提出可通过“内部推荐”或“付费培训”渠道确保获得面试乃至录用机会。",
+          "stage_3_trap": "以“推荐费”、“培训费”、“名额锁定费”等名义，要求学生支付数百至数千元。为增加可信度，可能还会发送伪造的“录用保障协议”。",
+          "stage_4_escalation": "在学生付款后，继续以“置装费”、“背景核查费”、“岗位打理费”等名目繁多的理由，要求追加付款。",
+          "stage_5_execution": "当学生无力或不愿再支付费用时，骗子会发送一封伪造的“拒信”，或以“名额已满”为由拖延，最终失联。"
+        },
+        "key_tactics_used": [
+          "冒充权威身份 (Impersonating Authority)",
+          "利用信息不对称 (Exploiting Information Asymmetry)",
+          "承诺保证结果 (Promising a Guaranteed Outcome)",
+          "虚构流程环节 (Fabricating procedural steps)"
+        ],
+        "red_flags_and_prevention": {
+          "red_flags": [
+            "任何在入职前就要求付费的招聘行为（推荐、培训、服装等）。",
+            "招聘方仅使用个人社交账号或非企业邮箱进行沟通。",
+            "过分承诺“保证录用”。",
+            "面试或沟通流程极其随意、不专业。"
+          ],
+          "prevention": "正规企业招聘不收取任何费用。所有招聘信息都应通过官方网站或知名招聘平台进行核实。切勿向个人账户支付任何与求职相关的费用。"
+        }
+      },
+      {
+        "kb_entry_id": "KB-UGRAD-003",
+        "scam_name": "“注销学生账户/修复个人信用”骗局 (Closing Student Accounts / Credit Repair Scam)",
+        "scam_type_tags": [
+          "冒充客服/金融机构 (Impersonating CS/Financial Institution)",
+          "恐吓类型骗局 (Intimidation Scam)",
+          "信息窃取 (Information Theft)"
+        ],
+        "scammer_persona": "“XX金融平台客服”、“金融监管机构顾问”、“学生金融服务清退专员”",
+        "deception_narrative_flow": {
+          "stage_1_lure": "骗子通过非法渠道获取学生信息，打电话时能准确说出其姓名、学校、身份证号，以“官方人员”身份建立信任。",
+          "stage_2_hook": "谎称根据“最新政策”，学生时期注册的在线金融账户必须注销，否则会影响个人信用记录，对未来发展（如就业、购房）造成严重后果。",
+          "stage_3_trap": "诱导学生下载多个网络借贷App，并声称注销账户前需要“清空授信额度”，即把平台能借的钱全部借出来。",
+          "stage_4_execution": "指导学生将借出的款项，转入一个所谓的“官方对公安全账户”进行“资金核验与清算”。实际上，这是骗子的个人账户。",
+          "stage_5_phishing": "转账后，骗子可能进一步谎称操作失败或需要验证，向学生索要银行发送的短信验证码，以图划走学生自己账户内的资金。"
+        },
+        "key_tactics_used": [
+          "冒充权威身份 (Impersonating Authority)",
+          "利用信息泄露建立信任 (Using Leaked Info to Build Trust)",
+          "恐吓与威胁话术 (Intimidation and Threatening Language)",
+          "制造虚假紧迫感 (False Urgency)"
+        ],
+        "red_flags_and_prevention": {
+          "red_flags": [
+            "接到自称客服的电话，要求进行“注销账户”或“清零额度”操作。",
+            "被要求从借贷平台借款，并转账至指定账户。",
+            "对方声称不照做会影响个人信用记录。",
+            "向任何人提供银行或支付平台的短信验证码。"
+          ],
+          "prevention": "个人信用由国家专门机构管理，任何企业或个人无权擅自“修复”或“影响”。不存在所谓的“安全账户”。接到此类电话，应立即挂断并通过官方渠道核实。"
+        }
+      },
+      {
+        "kb_entry_id": "KB-UGRAD-004",
+        "scam_name": "游戏账号/虚拟物品交易骗局 (Gaming Account / Virtual Item Trading Scam)",
+        "scam_type_tags": [
+          "网络交易骗局 (Online Trading Scam)",
+          "虚假平台 (Fake Platform)",
+          "兴趣圈骗局 (Hobby Group Scam)"
+        ],
+        "scammer_persona": "“退坑大神”、“职业玩家”、“游戏商人”",
+        "deception_narrative_flow": {
+          "stage_1_lure": "在游戏社群、论坛或二手平台发布帖子，声称因“毕业/工作”等原因，低价出售带有稀有皮肤/装备的高价值游戏账号。",
+          "stage_2_hook": "与买家联系后，展示大量截图或视频证明账号真实性。当买家提出在官方或主流第三方平台交易时，骗子以“平台费太高”、“交易太慢”为由拒绝。",
+          "stage_3_trap": "诱导买家在一个骗子自建的、界面与正规平台高度相似的“虚假交易平台”上交易，或直接要求“先付款后给号”。",
+          "stage_4_execution": "若直接交易，收款后立即失联。若在虚假平台，买家付款后，平台会弹出“账户冻结”、“需要解冻金”等提示。",
+          "stage_5_sunk_cost": "以“解冻金”、“保证金”、“风险认证费”等名义，不断要求买家继续转账，否则之前的付款将“无法退回”，直至买家醒悟。"
+        },
+        "key_tactics_used": [
+          "低价诱惑 (Low-Price Bait)",
+          "规避安全渠道 (Evading Secure Channels)",
+          "搭建虚假网站 (Building Fake Websites)",
+          "沉没成本心理 (Sunk Cost Fallacy)"
+        ],
+        "red_flags_and_prevention": {
+          "red_flags": [
+            "交易价格远低于市场公允价值。",
+            "卖家拒绝通过游戏官方或知名、可靠的第三方平台进行交易。",
+            "被要求在一个陌生的、闻所未闻的网站上进行支付或操作。",
+            "支付后被告知需要缴纳各种额外费用才能完成交易。"
+          ],
+          "prevention": "所有虚拟物品交易，务必在官方或信誉卓著的第三方担保平台进行。切勿私下交易，不要在不明网站输入任何支付信息。"
+        }
+      }
+    ]
+  }
+}

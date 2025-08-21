@@ -1,0 +1,6 @@
+# Local Netlify folder
+.netlify
+
+
+# macOS specific files
+.DS_Store

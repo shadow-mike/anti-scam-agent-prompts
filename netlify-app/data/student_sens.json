@@ -1,0 +1,238 @@
+{
+  "data": {
+    "knowledge_base_id": "KB-EDU-UGRAD",
+    "target_demographic": "在校及刚毕业大学生 (University Students & Recent Graduates)",
+    "demographic_vulnerabilities": [
+      "社会经验不足，对职场、金融流程缺乏认知",
+      "经济压力大，有强烈的兼职、赚钱需求",
+      "求职心切，渴望获得实习或工作机会，容易被“名企”光环迷惑",
+      "对“征信”、“档案”等概念一知半解，易被权威话术恐吓",
+      "习惯于线上沟通和操作，对非官方链接、App的警惕性不足"
+    ],
+    "scam_profiles": [
+      {
+        "kb_entry_id": "KB-UGRAD-001",
+        "scam_name": "“刷单/点赞/做任务”返利诈骗 (Online Task / 'Brushing' Scam)",
+        "scam_type_tags": [
+          "兼职诈骗 (Part-time Job Scam)",
+          "预付费用诈骗 (Advance-Fee Fraud)",
+          "沉没成本陷阱 (Sunk Cost Trap)"
+        ],
+        "scammer_persona": "“电商平台任务派单员”、“品牌推广部经理”、“App地推团队”",
+        "deception_narrative_flow": {
+          "stage_1_lure": "通过社交媒体、校园群发布“轻松、高薪、日结”的兼职广告，如“每单10-50元，只需手机操作”，吸引学生注意。",
+          "stage_2_hook": "引导学生下载特定聊天App或进入小群。派发一个“体验任务”（如点赞、关注公众号），并【立即返还】小额本金和佣金（如支付50元，返还55元），以此建立信任。",
+          "stage_3_trap": "声称“体验期”结束，要获得更高佣金必须做“进阶任务”或“多单联刷任务”。这类任务要求学生预先垫付数百甚至数千元的商品本金。",
+          "stage_4_escalation": "当前一笔大额垫付后，骗子以“系统卡单”、“任务超时”、“操作失误”等借口，告知学生的资金和佣金已被冻结。",
+          "stage_5_sunk_cost": "为“解冻”资金，骗子会要求学生完成一个金额更大的“修复任务”或“双联单”，利用学生急于拿回本金的心理，让其投入更多钱，直至血本无归。"
+        },
+        "key_tactics_used": [
+          "初期小利引诱 (Initial Small Reward)",
+          "沉没成本谬误 (Sunk Cost Fallacy)",
+          "虚假紧迫感 (False Urgency)",
+          "同伙效应 (Using fake group members to show off earnings)"
+        ],
+        "red_flags_and_prevention": {
+          "red_flags": [
+            "任何要求预先垫付资金的“工作”。",
+            "承诺的报酬远高于正常市场水平。",
+            "通过非官方应用（如Telegram、私密聊天App）进行沟通和派单。",
+            "群聊中不断有人晒出“高额返利”截图。"
+          ],
+          "prevention": "牢记：所有刷单都是诈骗。不要相信任何需要自己先掏钱的兼职。正规公司招聘会通过官方渠道，签订正式合同，不会如此随意。"
+        }
+      },
+      {
+        "kb_entry_id": "KB-UGRAD-002",
+        "scam_name": "“注销校园贷”征信诈骗 (Cancel Student Loan / Credit Record Scam)",
+        "scam_type_tags": [
+          "身份冒充诈骗 (Impersonation Scam)",
+          "权威恐吓 (Authority Intimidation)",
+          "金融诈骗 (Financial Fraud)"
+        ],
+        "scammer_persona": "“XX金融平台客服”、“银监会/国家金融政策中心工作人员”",
+        "deception_narrative_flow": {
+          "stage_1_hook": "骗子冒充金融平台客服，准确报出学生的姓名、身份证、学校甚至贷款信息，声称“根据国家政策，需要注销大学期间注册的校园贷账户，否则会影响征信”。",
+          "stage_2_fear": "利用学生对“征信”的恐惧，强调不注销的严重后果，如“无法办理房贷车贷”、“被列为失信人员”等，制造恐慌。",
+          "stage_3_trap": "声称“注销账户”需要“清空信用额度”，引导学生到各大网贷平台，将所有可借额度提现。",
+          "stage_4_execution": "要求学生将提现的资金，转入一个所谓的“国家认证对接账户”或“安全账户”进行“资金对冲验证”，并承诺验证后资金会原路返还。",
+          "stage_5_exit": "一旦学生转账，骗子立即失联，学生不仅没注销账户，反而背上了新的网贷债务。"
+        },
+        "key_tactics_used": [
+          "信息优势 (Leveraging stolen personal data)",
+          "权威恐吓 (Authority Intimidation)",
+          "专业术语迷惑 (Using jargon like '资金对冲')",
+          "流程伪装 (Disguising theft as a necessary procedure)"
+        ],
+        "red_flags_and_prevention": {
+          "red_flags": [
+            "接到自称客服/监管机构的电话，要求你注销贷款账户。",
+            "任何要求你“清空额度”或“提现验证”的行为。",
+            "要求将资金转入任何“安全账户”或个人账户。",
+            "声称不配合就会影响个人征信。"
+          ],
+          "prevention": "个人征信由中国人民银行统一管理，任何机构和个人都无权“修改”或“注销”。接到此类电话，应立即挂断，并亲自登录官方App或联系官方客服核实，切勿听从对方的任何转账指引。"
+        }
+      },
+      {
+        "kb_entry_id": "KB-UGRAD-003",
+        "scam_name": "“名企实习/内推”招聘诈骗 (Fake Internship / Recruitment Scam)",
+        "scam_type_tags": [
+          "求职诈骗 (Job Scam)",
+          "身份冒充 (Impersonation Scam)",
+          "预付费用诈骗 (Advance-Fee Fraud)"
+        ],
+        "scammer_persona": "“世界500强公司HR”、“知名企业内推顾问”、“项目组负责人”",
+        "deception_narrative_flow": {
+          "stage_1_lure": "在求职平台、社交媒体发布极具吸引力的“名企实习”或“高薪岗位内推”信息，或直接向学生发送附带“录取通知书”的邮件。",
+          "stage_2_hook": "进行一个非常简单甚至潦草的“线上面试”（通常通过聊天软件），并很快“恭喜”学生被录用，满足其虚荣心和求职焦虑。",
+          "stage_3_trap": "以“办理入职”、“岗前培训”、“购买统一工服/设备”、“背景调查”或“保密协议保证金”等名义，要求学生预先支付一笔费用。",
+          "stage_4_escalation": "在支付第一笔费用后，会以“部门费”、“材料费”、“加急费”等名目，不断要求学生继续缴纳其他费用。",
+          "stage_5_exit": "当学生无力支付或产生怀疑时，骗子将其拉黑，彻底失联。"
+        },
+        "key_tactics_used": [
+          "名企光环效应 (Halo Effect of Famous Companies)",
+          "信息不对称 (Exploiting lack of knowledge about real hiring processes)",
+          "承诺诱惑 (Lure of a promising career)",
+          "预付费用诈骗 (Advance-Fee Fraud)"
+        ],
+        "red_flags_and_prevention": {
+          "red_flags": [
+            "任何在入职前就要求缴纳费用的“公司”。",
+            "面试流程过于简单、随意，完全通过线上聊天完成。",
+            "使用个人邮箱、非官方域名邮箱或社交账号进行沟通。",
+            "催促你快速缴纳费用，否则“名额作废”。"
+          ],
+          "prevention": "正规企业招聘，尤其是大公司，绝不会在入职前以任何名义向求职者收费。务必通过企业官网、官方招聘平台等多渠道核实招聘信息的真实性。对“内推”机会要保持警惕，通过多种方式联系到该公司内部员工进行确认。"
+        }
+      },
+      {
+        "kb_entry_id": "KB-UGRAD-004",
+        "scam_name": "“冒充导师/教授”求助诈骗 (Impersonating Professor / Mentor Scam)",
+        "scam_type_tags": [
+          "身份冒充诈骗 (Impersonation Scam)",
+          "权威/人情绑架 (Authority/Relationship Abuse)"
+        ],
+        "scammer_persona": "“你的论文导师”、“系里某位知名教授”、“辅导员”",
+        "deception_narrative_flow": {
+          "stage_1_hook": "骗子通过非法渠道获取学生和导师信息，用一个高仿的社交账号（微信/QQ）添加学生为好友，或直接发短信。",
+          "stage_2_rapport": "先以学术问题、论文进度、未来发展等话题进行关心和铺垫，建立虚假融洽关系，降低学生的戒心。",
+          "stage_3_trap": "突然话锋一转，声称自己正在“开会”、“陪同领导”、“办事不方便”，需要紧急用钱给“上级/亲戚”转一笔钱，但自己转不合适，想借用学生的名义“过一下账”。",
+          "stage_4_execution": "编造一个看似合理的借口（如“我直接转，人情上说不清”），让学生先垫付资金到其指定的账户，并承诺“会议一结束马上把钱还给你”。有时还会发送伪造的“转账截图”，声称钱已在路上，骗取信任。",
+          "stage_5_urgency": "在整个过程中，不断以“领导在等”、“马上要开会”等理由催促学生，使其没有时间思考和核实。"
+        },
+        "key_tactics_used": [
+          "权威崇拜心理 (Exploiting respect for authority)",
+          "建立虚假融洽关系 (False Rapport Building)",
+          "预判并化解质疑 (Anticipating and defusing doubt)",
+          "制造紧迫感 (Creating false urgency)"
+        ],
+        "red_flags_and_prevention": {
+          "red_flags": [
+            "“老师/导师”突然换号，并通过新号联系你。",
+            "以任何理由提出借钱或要求你代为转账。",
+            "谈话中不断强调“紧急”、“不方便”、“马上”等词汇。",
+            "只通过文字聊天，拒绝语音或视频通话。"
+          ],
+          "prevention": "凡是涉及金钱，无论对方是谁，都必须通过电话、视频或当面等多种方式进行身份确认。切勿因对方是“权威”就放松警惕。对任何“过账”、“垫付”的请求，一概拒绝。"
+        }
+      },
+      {
+        "kb_entry_id": "KB-UGRAD-005",
+        "scam_name": "虚假租房押金诈骗 (Fake Rental Deposit Scam)",
+        "scam_type_tags": [
+          "预付费用诈骗 (Advance-Fee Fraud)",
+          "生活服务诈骗 (Lifestyle Service Scam)",
+          "信息不对称 (Information Asymmetry)"
+        ],
+        "scammer_persona": "“房东本人”、“二房东”、“房屋中介”",
+        "deception_narrative_flow": {
+          "stage_1_lure": "在租房网站、社交媒体或校园论坛上发布一个“物超所值”的房源信息：地理位置优越、装修精美、但租金明显低于市场价，并配上网络盗用的精修图片。",
+          "stage_2_hook": "当学生前来咨询时，骗子会表现得非常诚恳，但会编造各种理由声称“无法立即看房”，如“我人在外地，下周才能回来”、“现在租客还没搬走，不方便打扰”或“房子太抢手，已经有十几个人预约了”。",
+          "stage_3_trap": "为打消学生疑虑，骗子会主动出示伪造的房产证照片、身份证照片甚至假合同，并利用学生“怕错过好房源”的心理，催促其“先交押金或定金锁定房源”。",
+          "stage_4_escalation": "在学生支付定金后，骗子会以“要交第一个月房租才能拿钥匙”、“要交中介费”、“要交卫生费”等名目，继续要求转账。",
+          "stage_5_exit": "一旦学生意识到不对劲或无力继续支付，骗子立即将其拉黑，彻底消失。"
+        },
+        "key_tactics_used": [
+          "低价诱惑 (Low-Price Lure)",
+          "制造稀缺性/紧迫感 (Creating Scarcity/Urgency)",
+          "伪造证明文件 (Forging Documents)",
+          "利用地理距离优势 (Exploiting physical distance)"
+        ],
+        "red_flags_and_prevention": {
+          "red_flags": [
+            "租金远低于同地段市场价。",
+            "房东以任何理由拒绝或推迟实地看房。",
+            "在未签订正规合同、未见到房东本人、未确认房产证原件的情况下，要求提前支付任何费用。",
+            "催促你快速做决定并转账。"
+          ],
+          "prevention": "租房黄金法则：不见面、不看房、不签合同，绝不转账。务必实地勘察房屋，核对房东身份证及房产证原件。尽可能通过大型、信誉良好的中介机构进行交易，并警惕任何催促你提前支付定金的行为。"
+        }
+      },
+      {
+        "kb_entry_id": "KB-UGRAD-006",
+        "scam_name": "游戏账号/装备交易诈骗 (Gaming Account / Virtual Item Trading Scam)",
+        "scam_type_tags": [
+          "网络交易诈骗 (Online Trading Scam)",
+          "钓鱼网站 (Phishing Website)",
+          "兴趣圈诈骗 (Hobby-related Scam)"
+        ],
+        "scammer_persona": "“退坑大神”、“职业玩家”、“游戏商人”",
+        "deception_narrative_flow": {
+          "stage_1_lure": "在游戏社群、贴吧或二手交易平台发布帖子，声称因“毕业/工作/出国”等原因，低价出售带有稀有皮肤/装备的高价值游戏账号。",
+          "stage_2_hook": "与买家（学生）取得联系后，会展示大量账号截图或视频，证明账号真实性。当学生提出要在官方或主流第三方平台交易时，骗子会以“平台手续费太高”、“平台交易太慢”为由拒绝，说服学生进行“私下交易”。",
+          "stage_3_trap": "诱导学生在一个骗子自建的、界面与正规平台高度相似的“虚假交易平台”上进行交易，或直接要求学生先付款后给账号。",
+          "stage_4_execution": "如果直接交易，骗子收款后直接拉黑。如果在虚假平台，学生付款后，平台会以“账户冻结需解冻费”、“需缴纳保证金才能提货”等理由，骗取更多钱财。",
+          "stage_5_phishing": "另一种变种是，骗子声称已将账号信息发到一个链接或文件中，诱导学生点击。该链接为钓鱼网站或木马病毒，旨在窃取学生的社交账号、支付密码等敏感信息。"
+        },
+        "key_tactics_used": [
+          "低价诱惑 (Low-Price Lure)",
+          "规避安全渠道 (Bypassing Secure Channels)",
+          "搭建钓鱼网站 (Phishing Website Construction)",
+          "利用兴趣共鸣 (Exploiting shared interests)"
+        ],
+        "red_flags_and_prevention": {
+          "red_flags": [
+            "交易价格远低于市场公允价值。",
+            "卖家拒绝通过游戏官方或知名、可靠的第三方平台进行交易。",
+            "被要求在一个陌生的、需要你重新注册并填写大量个人信息的网站上交易。",
+            "对方发送不明链接、二维码或文件让你点击/下载。"
+          ],
+          "prevention": "所有虚拟物品交易，务必在游戏官方内置的交易系统或信誉卓著的大型第三方担保平台进行。切勿脱离平台私下交易。不要点击任何来路不明的链接，保护好自己的账号密码和支付信息。"
+        }
+      },
+      {
+        "kb_entry_id": "KB-UGRAD-007",
+        "scam_name": "“裸聊”敲诈勒索 (Sextortion / Naked Chat Blackmail)",
+        "scam_type_tags": [
+          "敲诈勒索 (Blackmail/Extortion)",
+          "网络交友 (Online Dating Scam)",
+          "心理操控 (Psychological Manipulation)"
+        ],
+        "scammer_persona": "“美女/帅哥网友”",
+        "deception_narrative_flow": {
+          "stage_1_lure": "骗子在各大社交平台（抖音、探探、QQ等）上使用极具吸引力的帅哥/美女头像和资料，主动添加学生为好友并发起聊天。",
+          "stage_2_grooming": "在初期聊天中，骗子会表现得非常热情、投缘，与学生建立初步的情感连接和信任，为后续行为做铺垫。",
+          "stage_3_trap": "在气氛暧昧时，骗子会提议进行“更刺激”的视频聊天，并诱导学生下载一个特定的“直播”或“视频”App。这个App实际上是木马病毒，会自动窃取学生手机的通讯录。",
+          "stage_4_execution": "在视频聊天中，骗子会播放一段预先录制好的色情视频，同时引诱或欺骗学生暴露自己的身体。整个过程被骗子录屏。",
+          "stage_5_extortion": "视频结束后，骗子立即“变脸”，将学生的裸聊视频和窃取到的通讯录截图一并发给学生，威胁称“若不立即转账，就把视频发给你的家人、朋友、老师和同学”，进行敲诈勒索。这通常是持续性的，骗子会不断要求更多钱财。"
+        },
+        "key_tactics_used": [
+          "情感操控/引诱 (Emotional Grooming/Luring)",
+          "恶意软件/病毒 (Malware/Virus Deployment)",
+          "社会声誉威胁 (Threat to Social Reputation)",
+          "恐惧最大化 (Fear Maximization)"
+        ],
+        "red_flags_and_prevention": {
+          "red_flags": [
+            "网聊不久就主动提出进行大尺度、私密互动。",
+            "要求你下载来路不明的App进行视频聊天。",
+            "聊天过程中过于主动地展示挑逗性内容。",
+            "对方的身份信息模糊，拒绝在公开社交平台互动。"
+          ],
+          "prevention": "增强自我保护意识，拒绝任何网友的“裸聊”邀约。不要下载任何非官方应用商店的未知App。面对网络诱惑，要坚守底线。如果不幸被骗，不要屈服于威胁而转账，这是一个无底洞。要做的第一件事是立即报警，并保留所有聊天记录、转账记录和对方账户信息，交由警方处理。"
+        }
+      }
+    ]
+  }
+}
